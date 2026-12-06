@@ -81,8 +81,8 @@ Whether it's a journal to keep your thoughts organized, a budgeting app to track
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KingSlayer-double07&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="Favour's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KingSlayer-double07&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="Favour's GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
