@@ -1,4 +1,4 @@
-# Hey there, I'm Favour – @favourdslayer 👋
+# Hey there, I'm Favour – @favourdslayer
 
 A passionate dev who loves building mobile, web and desktop applications that solve real-world problems.
 
@@ -6,15 +6,15 @@ Whether it's a journal to keep your thoughts organized, a budgeting app to track
 
 ---
 
-### 🚀 What I Do
-- **Cross-Platform Apps** – React Native and Expo for mobile, Next.js for the web, Tauri for desktop
+### What I Do
+- **Cross-Platform Apps** – React Native and Expo for mobile, Next.js for the web, Tauri and Electron for desktop
 - **Intuitive UI/UX** – Clean, minimal, and user-friendly designs
 - **Offline-First Tools** – Apps that work even without an internet connection
 - **Practical Projects** – I build tools I would actually use (and do!)
 
 ---
 
-### 🧠 Skills
+### Skills
 
 **Languages**
 
@@ -29,6 +29,7 @@ Whether it's a journal to keep your thoughts organized, a budgeting app to track
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 
 **Web**
 
@@ -63,21 +64,21 @@ Whether it's a journal to keep your thoughts organized, a budgeting app to track
 
 ---
 
-### 📌 Featured Projects
+### Featured Projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[ReportWise](https://github.com/KingSlayer-double07/ReportWise)** · [Live](https://reportwise-landing-page.vercel.app) | A multi-tenant SaaS for Nigerian secondary schools: score entry, automated report sheets with PDF export, and role-based access for admins, teachers and students | Next.js, NestJS, Prisma, PostgreSQL, Paystack |
-| **[Budget Tracker](https://github.com/KingSlayer-double07/budget_tracker)** | A privacy-first budgeting app with recurring transactions, planned purchases, spending charts, budget alerts and biometric lock. All data stays on the device | React Native, Expo, SQLite |
-| **[GPA Calculator](https://github.com/KingSlayer-double07/GPA_Calculator)** · [Live](https://calculateyourgpa.vercel.app) | A free GPA calculator for students with custom grade scales and saved history. Works offline as an installable web app and on Android | React Native Web, Expo, Workbox |
-| **[FP & PF](https://github.com/KingSlayer-double07/fp-and-pf)** · [Live](https://fp-and-pf.vercel.app) | A two-person accountability app with shared goals, daily check-ins, live nudges and a daily verse | Next.js, Firebase, Tailwind CSS |
-| **[For Ashabi](https://github.com/KingSlayer-double07/for-ashabi)** | A personal app for memories and reflections: a private diary, a photo gallery and daily affirmations with morning reminders | React Native, Expo |
+| **ReportWise** | A multi-tenant SaaS for Nigerian secondary schools: score entry, automated report sheets with PDF export, and role-based access for admins, teachers and students | Next.js, NestJS, Prisma, PostgreSQL, Paystack |
+| **Budget Tracker** | A privacy-first budgeting app with recurring transactions, planned purchases, spending charts, budget alerts and biometric lock. All data stays on the device | React Native, Expo, SQLite |
+| **GPA Calculator** | A free GPA calculator for students with custom grade scales and saved history. Works offline as an installable web app and on Android | React Native Web, Expo, Workbox |
+| **PrintRate** | Helps graphic designers work out the total cost of a print job from printing cost, size and material | React Native, Expo, TypeScript |
+| **Topyen** | Inventory and sales tracking for a small business: record stock and sales, then see daily summaries | React Native, Expo, AsyncStorage |
 
 > More coming soon...
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=KingSlayer-double07&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="Favour's GitHub stats" />
@@ -90,7 +91,7 @@ Whether it's a journal to keep your thoughts organized, a budgeting app to track
 
 ---
 
-### 🌍 Let's Connect
+### Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/favourdslayer)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ba8e0dc855d1394e)
